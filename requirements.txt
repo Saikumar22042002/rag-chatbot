@@ -1,0 +1,11 @@
+streamlit
+numpy
+faiss-cpu
+python-dotenv
+pandas
+google-generativeai
+langchain-core
+langchain-text-splitters
+python-docx
+PyPDF2
+openpyxl
